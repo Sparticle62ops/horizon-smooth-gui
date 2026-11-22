@@ -1,12 +1,10 @@
 [package]
-name = "horizon-mod-smooth-gui"
-version = "0.1.0"
+name = "smooth_gui"
+version = "1.0.0"
 edition = "2024"
 license = "MIT"
 publish = false
-description = "Slice 1 of a Horizon port of Smooth GUI: the screen open/close animation model."
+description = "Smooth GUI, a native mod: screens ease open instead of popping."
 
-[lib]
-path = "src/lib.rs"
-
-[workspace]
+[dependencies]
+horizon-mod-api = { path = ".horizon/sdk/api/crates/horizon-mod-api" }
